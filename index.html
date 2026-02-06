@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Distance Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Distance Converter</h2>
+
+      <input type="number" id="value" placeholder="Enter value" />
+
+      <select id="conversion">
+        <option value="m_to_km">Meters to Kilometers</option>
+        <option value="km_to_m">Kilometers to Meters</option>
+      </select>
+
+      <button onclick="convert()">Convert</button>
+
+      <p id="result"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
